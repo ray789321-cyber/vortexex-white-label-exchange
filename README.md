@@ -78,7 +78,7 @@ Choose a licensing model that fits your rollout stage at [https://vortexex.cymru
 | Plan Tier | Pricing | Duration & Scope | Server Rebind Policy |
 | :--- | :--- | :--- | :--- |
 | **7-Day Full Trial** | **$99** | 7 days, all 7 enterprise modules unlocked for full evaluation | Evaluation window |
-| **Monthly Subscription** | **$699 / 30 days** | 30 days, all 7 enterprise modules unlocked | 1 free rebind per 30-day cycle |
+| **Monthly Subscription** | **$399 / 30 days** | 30 days, all 7 enterprise modules unlocked | 1 free rebind per 30-day cycle |
 | **Lifetime One-Time Buyout** | **From $2,800** | Permanent license (`base_exchange` $2,800 / `pkg_a_standalone` $800 / `flagship_all_in` $8,100) | 1 free server rebind every 180 days |
 
 - **Open-UI Customization**: Plaintext HTML/CSS/JS across the trading frontend and dual operations admin consoles — customize themes, layouts, and copy directly without vendor lock-in.
