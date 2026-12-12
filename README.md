@@ -19,6 +19,8 @@
 Experience the live dual-screen trading terminal and custom token market simulator directly in your browser (browser sandbox only; there is no `$0` self-serve download package):
 
 - **Interactive Dual-Screen Sandbox (`$0`)**: [https://demo.vortexex.cymru](https://demo.vortexex.cymru)
+- **Live 1080p Full Product Walkthrough (English, 2:30)**: [https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4)
+- **Live 1080p Full Product Walkthrough (繁體中文, 3:06)**: [https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4)
 - **Official Storefront & Automated License Delivery**: [https://vortexex.cymru](https://vortexex.cymru)
 - **Reseller & Agency Wholesale Desk**: [https://t.me/ANTolllo](https://t.me/ANTolllo)
 
