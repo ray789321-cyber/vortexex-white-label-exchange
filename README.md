@@ -22,6 +22,8 @@ Experience the live dual-screen global multi-asset trading workstation directly 
 - **Live 1080p Product Walkthrough (English, 0:55)**: [https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4)
 - **Live 1080p Full Product Walkthrough (繁體中文, 3:06)**: [https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4)
 - **Official Storefront & Automated License Delivery**: [https://vortexex.cymru](https://vortexex.cymru)
+- **Protected Card / Fiat Checkout (Contra Escrow)**: [Order on Contra](https://contra.com/s/lcAPMeN6-10-language-multi-asset-trading-and-market-pack-engine-docker)
+- **Protected Crypto Escrow (Worqen)**: [Order on Worqen](https://worqen.com/services/01a26826-71d3-7bcb-b68f-f635009512ef)
 - **Reseller & Agency Wholesale Desk**: [https://t.me/ANTolllo](https://t.me/ANTolllo)
 
 > **What you can test live right now:**
@@ -98,7 +100,10 @@ Start lean with Base or a Monthly Subscription and hot-unlock modular upgrades a
 
 ## Commercial Licensing & Pricing
 
-All plans are **100% self-serve turnkey software licenses** with automated delivery at [https://vortexex.cymru](https://vortexex.cymru) (or via platform Escrow on compatible marketplaces).
+All plans are **100% self-serve turnkey software licenses** with automated delivery at [https://vortexex.cymru](https://vortexex.cymru). Prefer third-party buyer protection? You can also order through platform Escrow:
+- **Direct Automated Delivery**: [vortexex.cymru](https://vortexex.cymru) *(instant license ticket & archive delivery)*
+- **Card / Fiat Protected Checkout**: [Contra (`$399/mo` Standard Plan)](https://contra.com/s/lcAPMeN6-10-language-multi-asset-trading-and-market-pack-engine-docker)
+- **Crypto Escrow Protection**: [Worqen Verified Listing](https://worqen.com/services/01a26826-71d3-7bcb-b68f-f635009512ef)
 
 ### Online Sandbox, Launch Intro Promo & 3-Tier Monthly Subscriptions
 
