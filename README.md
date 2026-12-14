@@ -8,7 +8,8 @@
 
 [![Live Interactive Sandbox](https://img.shields.io/badge/FREE_SANDBOX-Try_Multi--Asset_Demo-00c896?style=for-the-badge)](https://demo.vortexex.cymru)
 [![Official Storefront](https://img.shields.io/badge/DEPLOY_NOW-vortexex.cymru-0ea5e9?style=for-the-badge)](https://vortexex.cymru)
-[![Reseller & Agency](https://img.shields.io/badge/WHOLESALE-Telegram_%40ANTolllo-26A5E4?style=for-the-badge)](https://t.me/ANTolllo)
+[![Telegram Channel](https://img.shields.io/badge/TELEGRAM-@VortexExOfficial-26A5E4?style=for-the-badge)](https://t.me/VortexExOfficial)
+[![Reseller & Agency](https://img.shields.io/badge/WHOLESALE-Telegram_%40ANTolllo-1e293b?style=for-the-badge)](https://t.me/ANTolllo)
 
 </div>
 
