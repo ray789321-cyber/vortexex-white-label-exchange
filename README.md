@@ -1,8 +1,9 @@
 <div align="center">
 
-# VortexEx Gen-3 — Global Multi-Asset Trading & Modular Execution Infrastructure
+# VortexEx Gen-3 — Zero-DevOps Multi-Asset Trading Platform (With Built-In AI Setup Assistant)
 
-**3-Layer Decoupled Global Multi-Asset Architecture (Clean 22-Symbol US Equities Base + Free Unlimited Custom Instruments + Downloadable SHA-256 Pure-JSON Market Packs incl. HK/UK-EU, Commodities, Forex & Optional Digital Assets) · Spot & Perpetual Futures Live in V1 · Hybrid Node.js 20 + Compiled Go Binary Sidecar + PostgreSQL `NUMERIC(32,8)` ACID Ledger · 5-Minute Docker Deployment**
+**Tired of `$199` PHP exchange scripts that break on install, leak balances, and force you to hire a `$2,000/mo` developer just to keep them running?**  
+VortexEx Gen-3 is built so **the owner can deploy, brand, and operate everything themselves** — 5-minute Docker Compose + **Double-Click AI Setup Assistant (Windows/Mac + `$50` Complimentary API Credit)** · Full Operator Back-Office (**Withdrawal Approval Queue, Balance Adjustments, Account Freeze, Withdrawal Pause, Pair & Fee Controls**) · Clean 22-Symbol US Equities Base + 1-Click Pure-JSON Market Packs (HK, UK/EU, Gold, Forex & Optional Crypto) · Node.js 20 + Go Binary Sidecar + PostgreSQL `NUMERIC(32,8)` ACID Ledger.
 
 [English](README.md) · [繁體中文](docs/README.zh-TW.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Русский](docs/README.ru.md) · [Tiếng Việt](docs/README.vi.md) · [Español](docs/README.es.md) · [Português](docs/README.pt.md) · [ภาษาไทย](docs/README.th.md)
 
@@ -12,6 +13,17 @@
 [![Reseller & Agency](https://img.shields.io/badge/WHOLESALE-Telegram_%40ANTolllo-1e293b?style=for-the-badge)](https://t.me/ANTolllo)
 
 </div>
+
+---
+
+## Why Operators Ditch `$199` PHP Scripts for VortexEx Gen-3
+
+| Real Operator Pain Point | Typical `$199` PHP / Laravel Scripts | **VortexEx Gen-3 (Zero-DevOps Turnkey)** |
+| :--- | :--- | :--- |
+| **Installation & Boot** | Broken Composer deps, PHP version conflicts, manual Nginx/cron headaches — often never boots cleanly | **5-Min Docker Compose** OR double-click **`START_AI_SETUP.bat` / `.command`** (includes **`$50` complimentary AI Setup API credit** to guide you step-by-step in your language) |
+| **Ongoing Maintenance** | Requires hiring a `$1,500–$3,000/mo` dev to fix bugs and patch plugins | **Owner-Operated Control Plane**: Visual 5-Tab Portal CMS, 1-click Market Pack Store, zero PHP technical debt |
+| **Back-Office Controls** | Half-broken admin pages, floating-point balance drift | **Full Operator Suite**: **Withdrawal Approval Queue**, **Balance & Ledger Adjustments**, **Account Freeze**, **Withdrawal Pause**, **Trading Pair & Fee Controls**, Watch-Only `xpub` |
+| **Try Before You Buy** | Static screenshots or "book a sales call" | **Live Zero-Signup Dual-Screen Sandbox** (`demo.vortexex.cymru`) + **Contra / Worqen Escrow** |
 
 ---
 
