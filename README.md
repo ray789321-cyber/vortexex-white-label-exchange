@@ -19,7 +19,7 @@
 Experience the live dual-screen global multi-asset trading workstation directly in your browser (browser sandbox only; there is no `$0` self-serve download package):
 
 - **Interactive Dual-Screen Multi-Asset Sandbox (`$0`)**: [https://demo.vortexex.cymru](https://demo.vortexex.cymru)
-- **Live 1080p Full Product Walkthrough (English, 2:30)**: [https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4)
+- **Live 1080p Product Walkthrough (English, 0:55)**: [https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4)
 - **Live 1080p Full Product Walkthrough (繁體中文, 3:06)**: [https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4](https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4)
 - **Official Storefront & Automated License Delivery**: [https://vortexex.cymru](https://vortexex.cymru)
 - **Reseller & Agency Wholesale Desk**: [https://t.me/ANTolllo](https://t.me/ANTolllo)
@@ -35,7 +35,7 @@ Experience the live dual-screen global multi-asset trading workstation directly 
 
 Unlike legacy single-asset monolith scripts, **VortexEx Gen-3** cleanly separates its core engine from regional market data so every deployment starts minimal and compliant:
 
-- **Layer 1 — Clean Core Base (Shipped Out of the Box)**: Includes **22 US Equities** (zero-key live Yahoo chart feeds + Pro API slots) and **FREE unlimited Custom Instruments (`CUSTOM`)**, with a real DST/holiday market-hours engine. **Physically zero crypto files ship in the default bundle.**
+- **Layer 1 — Clean Core Base (Shipped Out of the Box)**: Includes **22 US Equities** (zero-key Yahoo market feeds out-of-box + hot-swappable Pro API slots) and **FREE unlimited Custom Instruments (`CUSTOM`)**, with a real DST/holiday market-hours engine and full **Buyer DIY & API Guide** (`BUYER_DIY_AND_API_GUIDE.md`). **Physically zero crypto files ship in the default bundle.**
 - **Layer 2 — Downloadable Pure-JSON Market Packs (1-Click Boss Admin Market Pack Store)**: Install regional and asset-class packs on demand — **HK Equities**, **UK/EU Equities**, **Commodities & Indices**, **Forex**, and **optional Digital Assets / Crypto**, with **additional regional & asset-class markets progressively expanding**. Every pack is **pure data (`.json`, zero executable code)**, **SHA-256 verified**, **default UNCHECKED after download**, **cleanly removable**, and supports **offline `.json` import**.
 - **Layer 3 — Commercial Feature DLCs (`1 Base + 6 DLC`)**: Modular enterprise capabilities unlocked cleanly without reinstalling.
 
@@ -51,7 +51,7 @@ Unlike legacy single-asset monolith scripts, **VortexEx Gen-3** cleanly separate
 | **Layer 2 Packs: Progressive Global Expansion** | Additional regional equities, indices & asset-class JSON packs | Native exchange calendars & offline `.json` import | **Progressively Expanding** |
 
 ### Two-Tier Market Data Adapter + Session Enforcement
-1. **Tier-1 Zero-Key Live Feeds Out of the Box**: Immediately streams global equities, gold, indices, and forex charts within 5 minutes of deployment with **$0 external market API keys required**.
+1. **Tier-1 Zero-Key Market Feeds Out of the Box**: Immediately populates global equities, gold, indices, and forex charts within 5 minutes of deployment via built-in server-side polling & persistent disk cache with **$0 external market API keys required**.
 2. **Tier-2 Pro API Hot-Swap Slots**: Enter your **Twelve Data**, **Finnhub**, or **Polygon.io** API key in the Boss Console to switch seamlessly to high-concurrency production feeds with automatic Tier-1 failover.
 3. **Strict Session Enforcement + 24/7 Testing Override**: Both frontend UI and backend execution (`POST /api/user/trade/order`) block invalid orders during weekends, exchange holidays, and HK lunch breaks (`403 MARKET_CLOSED`), with a single Boss toggle (`REAL_SCHEDULE` <-> `SIMULATION_24X7`) for continuous liquidity scenario testing.
 
