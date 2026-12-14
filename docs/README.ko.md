@@ -1,136 +1,38 @@
 <div align="center">
 
-# VortexEx — 턴키 화이트라벨 암호화폐 거래소 & 동적 마켓 엔진
+# VortexEx Gen-3 — 글로벌 멀티에셋 트레이딩 & 모듈러 실행 인프라
 
-**Tier-1 주요 시세 피드 미러 ＋ 독자 동적 마켓 엔진 ＋ Open-UI 아키텍처｜10개 국어 지원 현물·무기한 선물 플랫폼을 자체 Linux VPS에 5분 만에 셀프 구축**
+**6대 글로벌 시장(미국·홍콩·유럽/영국 주식, 원자재/지수, 외환 + 원클릭 선택형 Crypto) · 무료 무제한 커스텀 종목 · 키 없는 실시간 시세 · Node.js 20 + 컴파일된 Go Sidecar + PostgreSQL `NUMERIC(32,8)` ACID 원장 · 5분 Docker 배포**
 
-[English](../README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+[English](../README.md) · [繁體中文](README.zh-TW.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md) · [Português](README.pt.md) · [ภาษาไทย](README.th.md)
 
-[![무료 온라인 샌드박스](https://img.shields.io/badge/FREE_SANDBOX-실시간_체험하기-00c896?style=for-the-badge)](https://demo.vortexex.cymru)
-[![공식 사이트](https://img.shields.io/badge/도입하기-vortexex.cymru-0ea5e9?style=for-the-badge)](https://vortexex.cymru)
-[![파트너십](https://img.shields.io/badge/총판_문의-Telegram_%40ANTolllo-26A5E4?style=for-the-badge)](https://t.me/ANTolllo)
+[![무료 라이브 샌드박스](https://img.shields.io/badge/무료_샌드박스-멀티에셋_체험-00c896?style=for-the-badge)](https://demo.vortexex.cymru)
+[![공식 스토어](https://img.shields.io/badge/지금_배포-vortexex.cymru-0ea5e9?style=for-the-badge)](https://vortexex.cymru)
+[![에이전시 도매 문의](https://img.shields.io/badge/파트너_문의-Telegram_%40ANTolllo-26A5E4?style=for-the-badge)](https://t.me/ANTolllo)
 
 </div>
 
 ---
 
-## 무료 온라인 인터랙티브 샌드박스 (`$0` — 가입 불필요)
+## 무료 듀얼 스크린 라이브 샌드박스 (`$0` — 가입 불필요)
 
-듀얼 스크린 거래 단말과 자체 토큰 시세 시뮬레이터를 브라우저에서 바로 체험해 보세요(브라우저 전용 샌드박스이며 `$0` 셀프 다운로드 패키지는 제공되지 않습니다):
-
-- **듀얼 스크린 인터랙티브 샌드박스 (`$0`)**: [https://demo.vortexex.cymru](https://demo.vortexex.cymru)
-- **공식 스토어 & 자동 라이선스 발급**: [https://vortexex.cymru](https://vortexex.cymru)
-- **에이전시 / 리셀러 도매 문의**: [https://t.me/ANTolllo](https://t.me/ANTolllo)
-
-> **지금 바로 테스트할 수 있는 기능:**
-> - 원하는 티커와 초기 가격으로 원클릭 자체 토큰 발행 및 과거 캔들 데이터 즉시 생성
-> - Tier-1 주요 시장 피드와 동기화된 실시간 캔들 차트 및 15호가창 확인
-> - 다단계 추세 스케줄링, 밀리초 단위 윅(꼬리) 시뮬레이션 및 선물 롱/숏 자동 유동성 밸런스 실시간 검증
+- **인터랙티브 멀티에셋 샌드박스 (`$0`)**: [https://demo.vortexex.cymru](https://demo.vortexex.cymru)
+- **1080p 실사용 영상**: [EN](https://vortexex.cymru/media/VortexEx_Showcase_EN_1080p.mp4) · [ZH](https://vortexex.cymru/media/VortexEx_Showcase_ZH_1080p.mp4)
+- **공식 라이선스 자동 발급**: [https://vortexex.cymru](https://vortexex.cymru) · **Telegram**: [@ANTolllo](https://t.me/ANTolllo)
 
 ---
 
-## 핵심 경쟁력 아키텍처
+## 6대 글로벌 시장 · 키리스 실시간 피드 · 무료 무제한 커스텀 종목
 
-### 1. Tier-1 주요 시장 피드 미러 ＋ 독자 동적 마켓 엔진
-중소 운영사 및 에이전시가 **수백만 달러 규모의 외부 유동성 예치금을 묶지 않고도** **70+ 주요 현물 및 무기한 선물 페어**에서 대형 거래소 수준의 캔들 차트와 호가창 체감을 구현할 수 있습니다. VortexEx 독자 **동적 마켓 엔진**은 **선물 롱/숏 자동 유동성 밸런스**, 원클릭 자체 토큰 상장, 48시간 궤적 미리보기, 다단계 파동 제어를 완벽히 통합합니다.
-
-### 2. Open-UI 개방형 프론트엔드 ＋ 강화 클로즈드 코어
-- **100% 오픈소스 프론트엔드 UI**: 3개 프론트엔드(`frontend`, `frontend_admin`, `frontend_portal_admin`) 전체를 평문 HTML/CSS/JS로 개방하며, 자연스러운 **10개 국어 네이티브 번역**(`EN`, `ZH-TW`, `ZH-CN`, `JA`, `KO`, `RU`, `VI`, `ES`, `PT`, `TH`)을 내장합니다. 벤더 종속 없이 자유롭게 브랜드와 UI를 커스터마이징할 수 있습니다.
-- **강화 클로즈드 코어 바이너리 엔진**: 체결·리스크·시세 핵심 엔진은 컴파일 보호되며 Ed25519 암호화 서명 라이선스 검증 및 **7일 오프라인 유예 기간**을 지원합니다.
-
-### 3. 4역할 상용 권한 격리
-실제 운영 조직 및 외주 사이트 운영을 위해 자금 및 핵심 제어 권한을 철저히 분리했습니다:
-
-| 역할 | 식별자 | 권한 범위 및 엄격한 격리 경계 |
-| :--- | :--- | :--- |
-| **오너 슈퍼 관리자** | `SUPER_ROOT` | 유동성 엔진, 잔고, 지갑 풀/`xpub`, 리스크 파라미터, 긴급 정지 및 운영자 계정 전체 통제. |
-| **프로모터 / 어필리에이트** | `affiliate` | 추천 코드 추적, 수수료 등급, 하위 실적 분석 및 텔레그램 실적 조회. |
-| **외주 사이트 운영자** | `SITE_OPERATOR` | **스크린샷 가이드형 5탭 비주얼 포털 CMS**(로고·배너·공지·링크·SEO) 및 **격리된 KYC 심사 대기열**만 접근 가능. 잔고·지갑·시스템 정지 권한 **완전 제로(0)**. |
-| **트레이더** | `user` | 현물·무기한 선물 거래, 멀티체인 입출금, 포트폴리오 분석 및 10개 국어 즉시 전환. |
-
-### 4. 워치온리(Watch-Only) `xpub` 입금 주소 파생 (VPS 개인키 제로)
-선택형 **HD `xpub` 워치온리 자동 입금 주소 파생**을 지원하여 **VPS 서버에 개인키를 단 하나도 저장하지 않고** 사용자별 고유 입금 주소를 자동 발급하며, 기존 수동 지갑 풀 방식과도 완벽히 호환됩니다.
-
-### 5. 5분 셀프서비스 Docker 구축
-깨끗한 Ubuntu 22.04 / 24.04 VPS에서 자동 Docker 설치 스크립트로 약 5분 만에 독립 구축할 수 있으며, **단일 노드**와 **WireGuard 듀얼 노드 에어갭 격리 토폴로지**(`DLC-C`)를 모두 지원합니다.
-
----
-
-## 기존 PHP 거래소 스크립트 대비 핵심 비교
-
-| 항목 | 구형 PHP / Laravel 스크립트 | VortexEx 상용 턴키 |
-| :--- | :--- | :--- |
-| **구축 시간** | PHP / Nginx 수동 디버깅 2~5일 | **약 5분** (셀프서비스 Docker 설치기) |
-| **시세 및 호가 체감** | 크롤러 중단·차트 흰 화면 빈발 | **Tier-1 시장 피드 미러** ＋ **동적 마켓 엔진** (선물 자동 유동성 밸런스) |
-| **UI 커스터마이징** | 서버 템플릿 종속, 수정 난해 | **100% Open-UI** (3대 UI 개방) ＋ **5탭 비주얼 포털 CMS** |
-| **권한 관리** | 단일 관리자 계정 공유 | **4역할 상용 권한 격리** (`SUPER_ROOT`, `affiliate`, `SITE_OPERATOR`, `user`) |
-| **입금 지갑 보안** | 운영 서버에 핫월렛 개인키 노출 | **워치온리 `xpub` HD 파생** (VPS 개인키 0) ＋ 수동 지갑 풀 호환 |
-| **다국어 지원** | 단일 언어 또는 기계 번역 | 거래 UI·관리자·봇 전반 **10개 국어 네이티브 내장** |
-| **모바일 환경** | 앱스토어 심사 장벽 | 반응형 모바일 UI ＋ **DLC-E** 전체화면 PWA & 무서명 iOS WebClip |
-| **인프라 주권** | 외부 SaaS 종속 | **고객 전용 Linux VPS 100% 독립 구축** (단일 노드 / WireGuard 2노드) |
-
----
-
-## V1 모듈러 아키텍처 (기본판 ＋ 6대 엔터프라이즈 DLC)
-
-- **V1 기본 거래소 (`base_exchange`)**: Tier-1 미러 70+ 주요 종목, 5분 Docker 설치기, 4역할 권한 격리, 5탭 스크린샷 가이드형 포털 CMS, `xpub`/수동 지갑 풀, 10개 국어, **텔레그램 단방향 입출금 알림**.
-- **DLC-A — 독자 동적 마켓 엔진 (`dynamic_engine`)**: 원클릭 자체 토큰 상장, 과거 K라인 자동 채움, 48시간 궤적 미리보기, 다단계 파동 제어, 밀리초 윅 테스트 및 **선물 롱/숏 자동 유동성 밸런스** (독립 REST + WebSocket 엔진 단품 구매 가능).
-- **DLC-B — 초고속 K라인 릴레이 허브 (`kline_hub`)**: 서버 측 멀티 타임프레임 K라인 캐싱·중계로 지역별 접속 끊김 및 차트 백화 현상 해소.
-- **DLC-C — 듀얼 노드 WireGuard 격리 토폴로지 (`dual_wg`)**: 엣지 프록시 노드와 코어 원장 노드를 암호화 WireGuard 터널로 분리하여 코어 서버의 공용 업무 포트를 완전 차단.
-- **DLC-D — 양방향 텔레그램 운영·어필리에이트 봇 (`tg_suite`)**: 양방향 운영 명령, 긴급 리스크 제어 및 어필리에이트 실적 조회 봇.
-- **DLC-E — 전체화면 PWA ＋ 무서명 iOS WebClip (`pwa_webclip`)**: 브랜드 홈화면 앱 및 Apple `.mobileconfig` 자동 생성으로 앱스토어 심사 없이 전체화면 설치.
-- **DLC-F — 고빈도 매칭 엔진 포트 (`high_freq_matching`)**: 외부 커스텀 매칭 엔진을 저지연으로 연동하는 표준 실행 포트.
-
----
-
-## 투명한 상용 라이선스 가격 (월간 구독 / V1 영구 구매 / V2 로드맵)
-
-모든 플랜은 [https://vortexex.cymru](https://vortexex.cymru)에서 자동 발급되는 **100% 셀프서비스 턴키 소프트웨어 라이선스**입니다.
-
-### 무료 샌드박스 · 런칭 프로모션 · 3단계 월간 구독
-
-| 플랜 | 가격 | 포함 모듈 및 범위 | 업데이트 및 V2 혜택 |
+| 자산군 | 기본 내장 종목 | DST 거래시간 & 휴장 엔진 | 출고 기본 상태 |
 | :--- | :--- | :--- | :--- |
-| **무료 온라인 샌드박스** | **`$0`** | 브라우저 전용 데모 [demo.vortexex.cymru](https://demo.vortexex.cymru) *(`$0` 다운로드 패키지 없음)* | 실시간 온라인 평가 |
-| **시즌 / 런칭 첫 달 프로모션** *(진행 시)* | **`$99` (첫 달)** | Standard 플랜 범위 (`V1 Base` + 단방향 TG 알림 + `DLC-A` + `DLC-B`). **호스트/도메인당 1회 제한**; **영구 구매 시 100% 전액 차감**. | L1 보안·안정성 업데이트 |
-| **Standard 월간** | **`$399 / 월`** | 단일 노드 **V1 Base** ＋ 단방향 텔레그램 입출금 알림 ＋ **DLC-A** (동적 마켓 엔진 & 선물 유동성 밸런스) ＋ **DLC-B** (초고속 K라인 릴레이 허브) | **L1** 보안·안정성 업데이트 |
-| **Pro 월간** | **`$699 / 월`** | Standard 전체 포함 ＋ **DLC-D** (양방향 텔레그램 운영 & 어필리에이트 봇) ＋ **DLC-E** (전체화면 PWA + 무서명 iOS WebClip) | **L2** 성장 기능 업데이트 ＋ **V2 DLC 50% 할인** |
-| **Flagship VIP 월간** | **`$999 / 월`** | **V1 전체 7대 모듈** (**DLC-C** 듀얼 노드 WireGuard 격리 ＋ **DLC-F** 고빈도 매칭 엔진 포트 추가) | **L3 VIP 시즌 패스**: 구독 기간 중 **향후 모든 V2 DLC 자동 잠금 해제** ＋ 우선 문서 트러블슈팅 |
+| **US Equities (기본 홈)** | 20+ 미국 대표주/ETF (`AAPL`, `NVDA`, `TSLA`, `MSFT`, `SPY`, `QQQ` 등) | `America/New_York` 프리·정규·애프터 마켓 및 미국 공휴일 | **ON (기본 홈)** |
+| **HK Equities** | 12 홍콩 대표주 (`0700.HK`, `9988.HK`, `3690.HK`, `1810.HK` 등) | `Asia/Hong_Kong` 오전/오후장 및 **점심 휴장(12:00–13:00)** 차단 | **ON** |
+| **UK / EU Equities** | `SHEL.L` (GBp→GBP 자동 환산), `HSBA.L`, `AZN.L`, `ASML.AS`, `LVMH.PA`, `SAP.DE` | `Europe/London` & `Europe/Berlin` 개장시간/휴일 | **ON** |
+| **Commodities & Indices** | `XAU/USD`, `XAG/USD`, `WTI`, `SPX500`, `NAS100`, `HSI`, `UK100` | 24/5 연속 거래 및 주말 자동 차단 | **ON** |
+| **Forex Majors** | `EUR/USD`, `GBP/USD`, `USD/JPY`, `AUD/USD`, `USD/CAD`, `USD/CHF` | 24/5 글로벌 외환 세션 | **ON** |
+| **Crypto (선택 모듈)** | 70+ 현물·무기한 페어 | 24/7 연중무휴 | **관리자 1클릭 토글** *(기본 숨김)* |
+| **Custom Instruments** | **베이스 에디션 무료 무제한** — 티커·결제통화·피드·세션 자유 정의 | 실거래 스케줄 또는 `SIMULATION_24X7` 테스트 모드 | **전 플랜 무료** |
 
-### V1 영구 구매 라이선스 (`$2,800` 기본판 / `$8,100` V1 All-In)
-
-영구 셀프호스팅 라이선스, **180일마다 1회 무료 서버 재바인딩** 제공(조기 즉시 재바인딩 **`$200`**):
-
-| V1 모듈 / 번들 | 영구 구매가 | 비고 |
-| :--- | :--- | :--- |
-| **V1 기본 거래소 (`base_exchange`)** | **`$2,800`** | 코어 거래소, Open-UI, 4역할 격리, `xpub` 파생, 단방향 TG 알림 |
-| **DLC-A (`dynamic_engine`)** | **`$1,500`** *(독립 단품 **`$800`**)* | 거래소 통합 애드온 (`$1,500`) 또는 독립 REST+WS 엔진 (`$800`) |
-| **DLC-B (`kline_hub`)** | **`$600`** | 초고속 K라인 릴레이 허브 |
-| **DLC-C (`dual_wg`)** | **`$900`** | 듀얼 노드 WireGuard 에어갭 격리 |
-| **DLC-D (`tg_suite`)** | **`$500`** | 양방향 텔레그램 운영 & 어필리에이트 봇 |
-| **DLC-E (`pwa_webclip`)** | **`$600`** | 전체화면 PWA ＋ 무서명 iOS WebClip |
-| **DLC-F (`high_freq_matching`)** | **`$1,200`** | 고빈도 매칭 엔진 포트 |
-| **V1 All-In 영구 번들** | **`$8,100`** | V1 전체 7대 모듈 영구 잠금 해제 |
-
-### V2 DLC 로드맵 (출시 예정)
-- **Staking / Earn DLC** — 자유형 및 정기 수익 예치 볼트
-- **Options DLC** — 단기 사이클 및 표준 옵션 거래 모듈
-- **New Chain Scanners** — 신규 메인넷 자동 입금 스캐너 확장
-- *이용 정책*: **`$999/월` Flagship VIP 구독자**는 구독 기간 중 **자동 잠금 해제**; **`$699/월` Pro 구독자**는 **50% 할인**; **V1 영구 구매 보유자**는 원하는 DLC를 개별 애드온으로 추가 구매 가능.
-
----
-
-## 5분 셀프 구축 절차 및 OPSEC 클린 소프트웨어 보증
-
-1. [https://vortexex.cymru](https://vortexex.cymru)에서 플랜을 선택하고 6대 퍼블릭 체인(TRC20 / ERC20 / BEP20 / Solana / Polygon / Arbitrum)으로 자동 온체인 결제를 완료합니다.
-2. 라이선스 키(`LIC-XXXXX`), 24시간 유효 서명 다운로드 링크(SHA-256 무결성 검증), Ubuntu 22.04 / 24.04 VPS용 3줄 Docker 설치 명령어를 즉시 발급받습니다.
-3. **100% 셀프서비스 턴키 소프트웨어 납품**: 백도어 없음. 고객 서버의 SSH 접속 정보, DB 비밀번호, 지갑 개인키를 일절 요구하지 않습니다. 관리자 경로는 설치 시 무작위 비공개 경로로 분리되며(`/admin`, `/console`은 `404` 반환), Ed25519 암호화 서명 7일 오프라인 유예 기간을 기본 제공합니다.
-
-**에이전시 및 리셀러 도매 프로그램**: 100% Open-UI를 자체 브랜드로 커스터마이징하고 도매 라이선스 및 빠른 재바인딩/업그레이드 채널을 이용하세요. 문의: [@ANTolllo](https://t.me/ANTolllo)
-
-<details>
-<summary>관련 키워드</summary>
-
-`화이트라벨 암호화폐 거래소` · `가상자산 거래소 구축` · `도커 거래소 설치` · `선물 유동성 밸런스` · `xpub 워치온리 입금` · `Open-UI 거래소`
-
-</details>
+- **2계층 시세 어댑터**: 별도 API 키 없이 5분 설치 즉시 실시간 차트 가동; 관리 콘솔에서 **Twelve Data / Finnhub / Polygon.io** 키 입력 시 자동 핫스왑.
+- **엔터프라이즈 격리 & 라이선스 (`1 Base + 6 DLC`)**: 10개 국어 Open-UI, 4역할 권한 분리, `xpub` 워치온리 지갑(VPS 개인키 제로), Go Sidecar + PostgreSQL `NUMERIC(32,8)` ACID 원장. 월간 플랜 `$399 / $699 / $999` (첫 달 프로모 `$99`) 또는 V1 영구 라이선스 `$2,800`~`$8,100`.
