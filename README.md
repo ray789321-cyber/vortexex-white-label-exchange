@@ -75,7 +75,7 @@ Unlike legacy single-asset monolith scripts, **VortexEx Gen-3** cleanly separate
 ### 3. 4-Role Commercial Permission Isolation & Watch-Only `xpub`
 | Role | Identifier | Permissions & Strict Isolation |
 | :--- | :--- | :--- |
-| **Boss Super-Admin** | `SUPER_ROOT` | 1-click **Market Pack Store** (SHA-256 pure-JSON packs + offline import), free unlimited custom instruments, Pro feed keys, risk controls, system halt, and wallets/`xpub`. |
+| **Boss Super-Admin** | `SUPER_ROOT` | 1-click **Market Pack Store** (SHA-256 pure-JSON packs + offline import), free unlimited custom instruments, **withdrawal approval queue**, **balance & ledger adjustments**, **account freeze & withdrawal pause**, **trading pair & fee controls**, Pro feed keys, risk circuit-breakers, and wallets/`xpub`. |
 | **Promoter / Affiliate** | `affiliate` | Strict SQL-isolated referral tracking, commission tiers, and Telegram lookup. |
 | **Outsource Site Operator** | `SITE_OPERATOR` | **5-Tab Visual Portal CMS** (logo, banners, notices, links, SEO) + **isolated KYC queue**. Strictly **zero access** to balances, wallets, or system halt controls. |
 | **Trader** | `user` | Multi-market terminal (`US`/`HK`/`UK-EU`/Commodities/Forex/Custom + optional Crypto), unified collateral, multi-chain deposits/withdrawals, and 10-language switcher. |
@@ -89,7 +89,7 @@ Unlike legacy single-asset monolith scripts, **VortexEx Gen-3** cleanly separate
 
 Start lean with Base or a Monthly Subscription and hot-unlock modular upgrades anytime without reinstalling:
 
-- **V1 Base Multi-Asset Platform (`base_exchange`)**: Clean 22-symbol US Equities Core Base + free unlimited custom instruments + 1-click Boss Admin **Market Pack Store** (pure-JSON, SHA-256 verified, default UNCHECKED, cleanly removable, offline `.json` import for HK/UK-EU, Commodities, Forex, optional Digital Assets & progressively expanding regional packs), Spot & Perpetual Futures trading, DST/holiday session engine, zero-key live feeds, 5-minute Docker installer, 4-role isolation, 5-tab Visual Portal CMS, watch-only `xpub`, 10 native languages, and **1-way Telegram deposit/withdrawal alerts**.
+- **V1 Base Multi-Asset Platform (`base_exchange`)**: Clean 22-symbol US Equities Core Base + free unlimited custom instruments + 1-click Boss Admin **Market Pack Store** (pure-JSON, SHA-256 verified, default UNCHECKED, cleanly removable, offline `.json` import for HK/UK-EU, Commodities, Forex, optional Digital Assets & progressively expanding regional packs), Spot & Perpetual Futures trading, DST/holiday session engine, zero-key live feeds, **full back-office controls (withdrawal approval queue, balance adjustments, account freeze, withdrawal pause, trading pair & fee controls)**, 5-minute Docker installer, 4-role isolation, 5-tab Visual Portal CMS, watch-only `xpub`, 10 native languages, and **1-way Telegram deposit/withdrawal alerts**.
 - **DLC-A — Configurable Market Simulation & Liquidity Engine (`dynamic_engine`)**: Custom scenario asset liquidity, 48H scenario replay, multi-stage liquidity schedules, instant wick stress testing, and **Automated Long/Short Exposure Telemetry** (also offered standalone as REST + WS engine).
 - **DLC-B — Multi-Asset High-Speed Kline Relay Hub (`kline_hub`)**: Server-side multi-timeframe candlestick ring cache offloading 80%+ public chart traffic with automatic Pro API failover.
 - **DLC-C — Dual-Node WireGuard Air-Gapped Topology (`dual_wg`)**: Encrypted WireGuard tunnel separating public edge proxy from isolated core ledger host with zero public business ports on core.
